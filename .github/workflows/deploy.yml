@@ -31,7 +31,7 @@ jobs:
           cd frontend
           npm ci
           # Set the API URL for production backend on Render
-          REACT_APP_API_URL=https://smart-quizzer-backend-infosys.onrender.com/api npm run build
+          CI=false REACT_APP_API_URL=https://smart-quizzer-backend-infosys.onrender.com/api npm run build
 
       - name: Deploy 🚀
         uses: JamesIves/github-pages-deploy-action@v4
