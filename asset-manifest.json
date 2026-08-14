@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Smart-Quizzer-AI_Infosys/static/css/main.216af2f9.css",
+    "main.js": "/Smart-Quizzer-AI_Infosys/static/js/main.82a70673.js",
+    "index.html": "/Smart-Quizzer-AI_Infosys/index.html",
+    "main.216af2f9.css.map": "/Smart-Quizzer-AI_Infosys/static/css/main.216af2f9.css.map",
+    "main.82a70673.js.map": "/Smart-Quizzer-AI_Infosys/static/js/main.82a70673.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.216af2f9.css",
+    "static/js/main.82a70673.js"
+  ]
+}
