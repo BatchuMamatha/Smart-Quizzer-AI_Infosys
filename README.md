@@ -1,6 +1,8 @@
-﻿# 🎓 Smart Quizzer AI
+# 🎓 Smart Quizzer AI
 
 An intelligent, adaptive learning platform that uses AI to generate personalized quizzes and provide real-time performance analytics.
+
+👉 **Live Demo:** [Smart Quizzer AI](https://batchumamatha.github.io/Smart-Quizzer-AI_Infosys/)
 
 [![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white)](https://reactjs.org/)
 [![Flask](https://img.shields.io/badge/Flask-3.0-000000?logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
