@@ -189,7 +189,7 @@ const App: React.FC = () => {
   return (
     <ErrorBoundary>
       <ThemeProvider>
-        <Router>
+        <Router basename={process.env.PUBLIC_URL}>
           <div className="App">
             {/* Toast notifications */}
             <ToastContainer toasts={toasts} onClose={removeToast} position="top-right" />

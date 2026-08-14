@@ -2,6 +2,7 @@
   "name": "smart-quizzer-frontend",
   "version": "1.0.0",
   "private": true,
+  "homepage": "https://batchumamatha.github.io/Smart-Quizzer-AI_Infosys",
   "dependencies": {
     "@tailwindcss/forms": "^0.5.0",
     "@types/node": "^16.18.0",
